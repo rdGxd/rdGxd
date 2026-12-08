@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Rodrigo!
 
-Desenvolvedor **Full Stack** focado no ecossistema **TypeScript**, construindo aplicações web modernas e APIs escaláveis com **Node.js, NestJS, React e Next.js**.
+Desenvolvedor **Full Stack** focado nos ecossistemas **TypeScript** e **Java**, construindo aplicações web modernas e APIs escaláveis com **Node.js, NestJS, Spring Boot, React e Next.js**.
 
 Trabalho orientado a boas práticas de engenharia — **SOLID, Clean Code, TDD e CI/CD** — com foco em código limpo, testável e pronto para produção.
 
@@ -9,9 +9,9 @@ Trabalho orientado a boas práticas de engenharia — **SOLID, Clean Code, TDD e
 ## 🚀 Especialidades
 
 - **Front-end:** Interfaces responsivas e performáticas com **React, Next.js e TailwindCSS**
-- **Back-end:** APIs REST, autenticação/autorização e microsserviços com **Node.js, NestJS e Express**
-- **Dados & Mensageria:** Modelagem relacional e NoSQL (**PostgreSQL, MySQL, MongoDB**) e comunicação assíncrona com **RabbitMQ**
-- **Qualidade & Testes:** Testes unitários e de integração com **Jest, Vitest e Testing Library**
+- **Back-end:** APIs REST, autenticação/autorização e microsserviços com **Java, Spring Boot, Node.js, NestJS e Express**
+- **Dados & Mensageria:** Modelagem relacional e NoSQL (**PostgreSQL, MySQL, MongoDB**), ORMs (**JPA/Hibernate, Prisma, TypeORM**) e comunicação assíncrona com **RabbitMQ**
+- **Qualidade & Testes:** Testes unitários e de integração com **JUnit, Mockito, Jest, Vitest e Testing Library**
 - **Cloud & Infraestrutura:** Conteinerização e deploy utilizando **Docker, Kubernetes, AWS e GCP**
 
 ---
@@ -26,17 +26,21 @@ Trabalho orientado a boas práticas de engenharia — **SOLID, Clean Code, TDD e
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### Back-end & Dados
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![TypeORM](https://img.shields.io/badge/TypeORM-FF7300?style=for-the-badge&logo=typeorm&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
 ### Testes, DevOps & Cloud
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
@@ -52,8 +56,8 @@ Trabalho orientado a boas práticas de engenharia — **SOLID, Clean Code, TDD e
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rdGxd&theme=dark&exclude=HTML,CSS,Portugol,C%23,Java"/>
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdGxd&theme=dark&exclude=HTML,CSS,Portugol,C%23,Java"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rdGxd&theme=dark&exclude=HTML,CSS,Portugol,C%23"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdGxd&theme=dark&exclude=HTML,CSS,Portugol,C%23"/>
 </div>
 
 ---
